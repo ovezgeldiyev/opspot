@@ -1,0 +1,20 @@
+// 1024px
+@include lg-xlg {
+  @include application-lg-xlg;
+}
+// 930px
+@include md-lg {
+  @include application-md-lg;
+}
+// 750px
+@include sm-md {
+  @include application-sm-md;
+}
+// 650px
+@include sm-md-extra {
+  @include application-sm-md-extra;
+}
+// 540px
+@include xsm-sm {
+  @include application-xsm-sm;
+}
